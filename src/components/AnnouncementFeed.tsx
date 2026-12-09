@@ -244,7 +244,7 @@ export function AnnouncementFeed({ fallback, autoOpenLatest = false }: { fallbac
           }}
           className="relative inline-flex size-10 items-center justify-center rounded-full text-sky-300 transition hover:bg-sky-300/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300"
         >
-          <Bell aria-hidden="true" className="size-5" />
+          <Bell aria-hidden="true" className="size-5" fill="currentColor" />
           {unreadCount > 0 && (
             <span className="absolute -right-1 -top-1 flex h-3.5 items-center justify-center rounded-sm bg-red-600 px-1 text-[8px] font-bold leading-none text-white">
               NEW
